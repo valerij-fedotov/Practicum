@@ -1,0 +1,234 @@
+body {
+		margin: 0;
+	}
+
+	.palette__container {
+		display: flex;
+		justify-content: center;
+		width: 100%;
+		background-color: rgb(70, 70, 70);
+	}
+
+	label {
+		line-height: 150%;
+		user-select: none;
+	}
+
+	.palette {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+		max-width: 1280px;
+		background-color: #525252;
+		padding: 0px 20px 40px;
+	}
+
+	.palette__wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 15px;
+	}
+
+	.palette__wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 20px;
+		justify-content: center;
+	}
+
+	.palette__item-wrapper {
+		background: #3a3a3a;
+		border-radius: 20px;
+		padding: 16px;
+		width: 200px;
+		transition: 0.2s;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+	}
+
+	.palette__color-group {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		margin-bottom: 12px;
+	}
+
+	.palette__color-row {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		flex-wrap: wrap;
+	}
+
+	.palette__color-row label {
+		font-size: 14px;
+		font-weight: 500;
+		min-width: 110px;
+		color: #eee;
+	}
+
+	.palette__color-copy-btn {
+		width: 40px;
+		height: 25px;
+		background-image: url('images/copy.png');
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: contain;
+		border: none;
+		cursor: pointer;
+		background-color: transparent;
+	}
+
+	.palette__item {
+		width: 50px;
+		height: 40px;
+		border: none;
+		cursor: pointer;
+		background: transparent;
+		margin-bottom: 0;
+	}
+
+	input[type="color"] {
+		-webkit-appearance: none;
+		appearance: none;
+		border: none;
+		padding: 0;
+	}
+
+	input[type="color"]::-webkit-color-swatch-wrapper {
+		padding: 0;
+	}
+
+	input[type="color"]::-webkit-color-swatch {
+		border: 2px solid #fff;
+		border-radius: 8px;
+	}
+
+	.palette__hex-input {
+		width: 95px;
+		background: #222;
+		border: 1px solid #777;
+		color: white;
+		border-radius: 8px;
+		padding: 6px 8px;
+		font-size: 13px;
+		font-family: monospace;
+		cursor: pointer;
+		text-align: center;
+	}
+
+	.palette__hex-input:hover {
+		background: #333;
+	}
+
+	.palette__result {
+		display: block;
+		margin-top: 12px;
+		padding: 8px 10px;
+		border-radius: 40px;
+		font-size: 13px;
+		font-weight: bold;
+		text-align: center;
+		background: #2c2c2c;
+		color: #ddd;
+	}
+
+	.AAA {
+		color: rgb(59, 179, 59);
+	}
+
+	.AA {
+		color: rgb(255, 207, 48);
+	}
+
+	.FAIL {
+		color: red;
+	}
+
+	.palette__add-item-btn {
+		width: 48px;
+		height: 48px;
+		border-radius: 50%;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		font-size: 36px;
+		border: none;
+		cursor: pointer;
+		background: #2c2c2c;
+		color: #fff;
+		transition: 0.1s;
+		margin-top: 20px;
+	}
+
+	.palette__add-item-btn:hover {
+		transform: scale(0.96);
+		background: #111;
+	}
+
+	.palette__tool-bar {
+		display: flex;
+		justify-content: center;
+		gap: 16px;
+		margin-top: 32px;
+		padding: 16px 20px;
+		background: #3a3a3a;
+		border-radius: 60px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+		flex-wrap: wrap;
+	}
+
+	.palette__tool-export,
+	.palette__tool-save {
+		background: rgb(44, 44, 44);
+		border: none;
+		color: #fff;
+		font-size: 14px;
+		font-weight: bold;
+		padding: 10px 24px;
+		border-radius: 40px;
+		cursor: pointer;
+		transition: 0.2s;
+		letter-spacing: 0.5px;
+		box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+	}
+
+	.palette__tool-export:hover,
+	.palette__tool-save:hover {
+		background: rgb(20, 20, 20);
+		transform: scale(0.96);
+		box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+	}
+
+	.palette__tool-export:active,
+	.palette__tool-save:active {
+		transform: scale(0.94);
+	}
+
+	.palette__tool-load-save {
+		background: #2c2c2c;
+		color: #eee;
+		border: 1px solid rgb(54, 167, 101);
+		border-radius: 40px;
+		padding: 10px 20px;
+		font-size: 14px;
+		font-weight: 500;
+		cursor: pointer;
+		outline: none;
+		transition: 0.2s;
+		font-family: inherit;
+	}
+
+	.palette__tool-load-save:hover {
+		background: #3a3a3a;
+		border-color: rgb(54, 167, 101);
+	}
+
+	.palette__tool-load-save:focus {
+		border-color: rgb(54, 167, 101);
+	}
+
+	.palette__tool-load-save option {
+		background: #2c2c2c;
+		color: #eee;
+	}

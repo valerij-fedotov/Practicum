@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>Палитра</title>
+</head>
+
+<body>
+	<div class="palette__container">
+		<div class="palette">
+			<h1 class="palette__title" style="color: #fff;">Палитра</h1>
+			<div class="palette__wrapper">
+				<div class="palette__item-wrapper" id="1">
+					<div class="palette__color-group">
+						<div class="palette__color-row">
+							<label for="1">Цвет Фона :</label>
+							<input type="color" class="palette__item" id="1" value="#9b0303">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex1" value="#9b0303"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy1"></button>
+						</div>
+						<div class="palette__color-row">
+							<label for="2" title="Копировать HEX текста">Цвет Текста :</label>
+							<input type="color" class="palette__item" id="2" value="#ecc6c6">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex2" value="#ecc6c6"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy2"></button>
+						</div>
+					</div>
+					<span class="palette__result">WCAG 2.1: —</span>
+				</div>
+
+				<div class="palette__item-wrapper" id="2">
+					<div class="palette__color-group">
+						<div class="palette__color-row">
+							<label for="3">Цвет Фона :</label>
+							<input type="color" class="palette__item" id="3" value="#79de78">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex3" value="#79de78"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy3"></button>
+						</div>
+						<div class="palette__color-row">
+							<label for="4" title="Копировать HEX текста">Цвет Текста :</label>
+							<input type="color" class="palette__item" id="4" value="#25d463">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex4" value="#25d463"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy4"></button>
+						</div>
+					</div>
+					<span class="palette__result">WCAG 2.1: —</span>
+				</div>
+
+				<div class="palette__item-wrapper" id="3">
+					<div class="palette__color-group">
+						<div class="palette__color-row">
+							<label for="5">Цвет Фона :</label>
+							<input type="color" class="palette__item" id="5" value="#c5c1f0">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex5" value="#c5c1f0"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy5"></button>
+						</div>
+						<div class="palette__color-row">
+							<label for="6" title="Копировать HEX текста">Цвет Текста :</label>
+							<input type="color" class="palette__item" id="6" value="#0c17ac">
+						</div>
+						<div class="palette__color-row">
+							<input type="text" class="palette__hex-input" id="hex6" value="#0c17ac"
+								title="Кликните чтобы скопировать HEX">
+							<button class="palette__color-copy-btn" id="copy6"></button>
+						</div>
+					</div>
+					<span class="palette__result">WCAG 2.1: —</span>
+				</div>
+
+
+
+				<button class="palette__add-item-btn">+</button>
+			</div>
+			<div class="palette__tool-bar">
+				<button class="palette__tool-export">Экспорт в CSS</button>
+				<button class="palette__tool-save">Сохранить палитру</button>
+				<select class="palette__tool-load-save">
+					<option value="1">1</option>
+					<select>
+			</div>
+		</div>
+	</div>
+
+
+	<script src="script.js"></script>
+</body>
+
+</html>
